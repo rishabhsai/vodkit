@@ -1,0 +1,228 @@
+{
+  "sample": {
+    "source": "Twitch public GraphQL",
+    "source_url": "https://www.twitch.tv/videos/2819363313",
+    "retrieved_at": "2026-07-15T00:00:00Z",
+    "normalized_to": "TwitchDownloader-compatible JSON",
+    "trimmed": true,
+    "message_count": 30
+  },
+  "video": {
+    "id": "2819363313",
+    "channel": "twitch",
+    "title": "Let's Chat Podcast Ep 9 | @djclancy talks to @Emilycc on day 1711 of her LIVE stream!",
+    "created_at": "2026-07-13T22:50:09Z"
+  },
+  "comments": [
+    {
+      "_id": "7dad90ae-9fbe-4c5a-ab41-287f2da2cfbb",
+      "content_offset_seconds": 157,
+      "created_at": "2026-07-13T22:52:48.098Z",
+      "commenter": { "name": "moneybabycam_", "display_name": "moneybabycam_" },
+      "message": { "body": "lilchi37DANDANDANCE", "user_color": "#1E90FF" }
+    },
+    {
+      "_id": "ac01ae3d-4473-40a6-8b66-a31359b239d2",
+      "content_offset_seconds": 159,
+      "created_at": "2026-07-13T22:52:50.318Z",
+      "commenter": { "name": "jordanrandyy", "display_name": "JordanRandyy" },
+      "message": { "body": "connecterd", "user_color": "#FF7847" }
+    },
+    {
+      "_id": "92c5478b-7828-477d-82d6-1a387aebbcdc",
+      "content_offset_seconds": 160,
+      "created_at": "2026-07-13T22:52:51.468Z",
+      "commenter": { "name": "ix_armenti_filius_okbung_", "display_name": "성모옥희의마굿간아들_" },
+      "message": { "body": "twitchLincLegend", "user_color": "#00FF7F" }
+    },
+    {
+      "_id": "82638230-5acd-47d5-ab56-88165352adb4",
+      "content_offset_seconds": 160,
+      "created_at": "2026-07-13T22:52:51.622Z",
+      "commenter": { "name": "shaunw1ck", "display_name": "shaunw1ck" },
+      "message": { "body": "hi twitch", "user_color": "#00FF7F" }
+    },
+    {
+      "_id": "fd344723-e741-4bd5-b835-1e2024f9f3dd",
+      "content_offset_seconds": 161,
+      "created_at": "2026-07-13T22:52:51.772Z",
+      "commenter": { "name": "parkerkowalke", "display_name": "parkerkowalke" },
+      "message": { "body": "this is crazy", "user_color": "#E626DC" }
+    },
+    {
+      "_id": "97db0826-cef9-4ce6-b7eb-f80e505ed14d",
+      "content_offset_seconds": 161,
+      "created_at": "2026-07-13T22:52:52.436Z",
+      "commenter": { "name": "buffalospicy", "display_name": "buffalospicy" },
+      "message": { "body": "omg she live with twitch WW", "user_color": "#A6C5FF" }
+    },
+    {
+      "_id": "6dc03782-4a0e-4abd-a15e-0dd67637290c",
+      "content_offset_seconds": 162,
+      "created_at": "2026-07-13T22:52:52.751Z",
+      "commenter": { "name": "deviousqt", "display_name": "Deviousqt" },
+      "message": { "body": "WW", "user_color": "#FF0000" }
+    },
+    {
+      "_id": "0bce90c7-8a7a-45dd-9cfa-c70fecc519a7",
+      "content_offset_seconds": 163,
+      "created_at": "2026-07-13T22:52:53.792Z",
+      "commenter": { "name": "jordanrandyy", "display_name": "JordanRandyy" },
+      "message": { "body": "connected", "user_color": "#FF7847" }
+    },
+    {
+      "_id": "59e08115-9586-49e9-ac28-4311389ae8c8",
+      "content_offset_seconds": 163,
+      "created_at": "2026-07-13T22:52:53.969Z",
+      "commenter": { "name": "t4echo2", "display_name": "t4echo2" },
+      "message": { "body": "welcome fellow chatters from Dan", "user_color": "#9ACD32" }
+    },
+    {
+      "_id": "f4dfc321-a1b4-4601-95a6-8041dba077c5",
+      "content_offset_seconds": 163,
+      "created_at": "2026-07-13T22:52:54.160Z",
+      "commenter": { "name": "drbutthugger", "display_name": "DrButthugger" },
+      "message": { "body": "sebmalHatSquad sebmalHatSquad", "user_color": "#FFFFFF" }
+    },
+    {
+      "_id": "45365016-1e1d-495e-92a3-be7a338fd16b",
+      "content_offset_seconds": 163,
+      "created_at": "2026-07-13T22:52:54.665Z",
+      "commenter": { "name": "ltl_wackman", "display_name": "ltl_wackman" },
+      "message": { "body": "sodaBongo <3", "user_color": "#FF0000" }
+    },
+    {
+      "_id": "82ed8b2c-6919-4b61-a117-1cf7306a39e5",
+      "content_offset_seconds": 164,
+      "created_at": "2026-07-13T22:52:55.093Z",
+      "commenter": { "name": "doopieow", "display_name": "DoopieOW" },
+      "message": { "body": "this is gunna be awesome", "user_color": "#9146FF" }
+    },
+    {
+      "_id": "5d75e1eb-2719-466a-a2f4-798fe8170abb",
+      "content_offset_seconds": 165,
+      "created_at": "2026-07-13T22:52:56.119Z",
+      "commenter": { "name": "lilboopeep_", "display_name": "lilboopeep_" },
+      "message": { "body": "Wow", "user_color": "#F91AFF" }
+    },
+    {
+      "_id": "4f2a9ca4-f1e9-47b4-9c6a-00bea90fccba",
+      "content_offset_seconds": 167,
+      "created_at": "2026-07-13T22:52:58.411Z",
+      "commenter": { "name": "muratm3", "display_name": "MURATM3" },
+      "message": { "body": "muratmSA", "user_color": "#FFE81F" }
+    },
+    {
+      "_id": "5d78f1f2-d8e5-48bb-ad8d-6310ad396782",
+      "content_offset_seconds": 167,
+      "created_at": "2026-07-13T22:52:58.424Z",
+      "commenter": { "name": "iiiixiiviixiiii", "display_name": "IIIIXIIVIIXIIII" },
+      "message": { "body": "GiveHeal GiveHeal GiveHeal NeedHeal NeedHeal NeedHeal GiveHeal GiveHeal", "user_color": "#B22222" }
+    },
+    {
+      "_id": "875e619d-47bc-449c-8a23-ee88c49c9ce4",
+      "content_offset_seconds": 169,
+      "created_at": "2026-07-13T22:52:59.775Z",
+      "commenter": { "name": "imalex8", "display_name": "ImAlex8" },
+      "message": { "body": "Hi twitch", "user_color": "#2E8B57" }
+    },
+    {
+      "_id": "0a4a7c64-3bff-4f26-a691-cef5d9442f9c",
+      "content_offset_seconds": 169,
+      "created_at": "2026-07-13T22:52:59.928Z",
+      "commenter": { "name": "snowblind258", "display_name": "Snowblind258" },
+      "message": { "body": "emilyccHey actual twitch chat", "user_color": "#00ECFF" }
+    },
+    {
+      "_id": "788892e5-7b27-41b3-9684-06ecfee96c93",
+      "content_offset_seconds": 169,
+      "created_at": "2026-07-13T22:53:00.147Z",
+      "commenter": { "name": "purelimzu", "display_name": "purelimzu" },
+      "message": { "body": "BigSad", "user_color": null }
+    },
+    {
+      "_id": "2f669e32-bbab-449d-82c9-0e22014cebe1",
+      "content_offset_seconds": 169,
+      "created_at": "2026-07-13T22:53:00.312Z",
+      "commenter": { "name": "brayzor69_", "display_name": "brayzor69_" },
+      "message": { "body": "SeemsGood SeemsGood", "user_color": null }
+    },
+    {
+      "_id": "fc1cc9b1-5b3b-4f98-8385-bf542b4a73ec",
+      "content_offset_seconds": 170,
+      "created_at": "2026-07-13T22:53:01.185Z",
+      "commenter": { "name": "greenerpastures", "display_name": "GreenerPastures" },
+      "message": { "body": "she's passionate about adopting dogs and fund raised for animals shelters", "user_color": "#19C564" }
+    },
+    {
+      "_id": "119d4d1d-4fbb-438d-87b4-07db1f1b0cdf",
+      "content_offset_seconds": 171,
+      "created_at": "2026-07-13T22:53:01.947Z",
+      "commenter": { "name": "fuelman27", "display_name": "Fuelman27" },
+      "message": { "body": "emilyccClap emilyccClap emilyccClap emilyccClap", "user_color": "#D2691E" }
+    },
+    {
+      "_id": "ba87acbd-3504-4714-bd58-197a428b8971",
+      "content_offset_seconds": 173,
+      "created_at": "2026-07-13T22:53:03.755Z",
+      "commenter": { "name": "heyitsnemo1", "display_name": "heyitsnemo1" },
+      "message": { "body": "emilyccDog emilyccDog emilyccDog emilyccDog emilyccDog emilyccDog", "user_color": "#8A2BE2" }
+    },
+    {
+      "_id": "7326037e-9b76-423a-a4a2-cd445447f39c",
+      "content_offset_seconds": 173,
+      "created_at": "2026-07-13T22:53:04.144Z",
+      "commenter": { "name": "lzrangel21", "display_name": "lzrangel21" },
+      "message": { "body": "BOP ExtraLife", "user_color": "#0000FF" }
+    },
+    {
+      "_id": "d9d4a097-6970-482a-8ecc-d757778853b8",
+      "content_offset_seconds": 173,
+      "created_at": "2026-07-13T22:53:04.414Z",
+      "commenter": { "name": "lilboopeep_", "display_name": "lilboopeep_" },
+      "message": { "body": "GG Emily!", "user_color": "#F91AFF" }
+    },
+    {
+      "_id": "2714947d-d4da-4232-a78e-8c7bc7e028e9",
+      "content_offset_seconds": 174,
+      "created_at": "2026-07-13T22:53:05.520Z",
+      "commenter": { "name": "itsgeryyy", "display_name": "itsgeryyy" },
+      "message": { "body": "twitchLincLegend twitchLincLegend twitchLincLegend twitchLincLegend twitchLincLegend twitchLincLegend", "user_color": "#9ACD32" }
+    },
+    {
+      "_id": "1d7c3683-45d2-4b61-9baf-7841f82fc3eb",
+      "content_offset_seconds": 177,
+      "created_at": "2026-07-13T22:53:07.895Z",
+      "commenter": { "name": "gooniecortez", "display_name": "GOONIECORTEZ" },
+      "message": { "body": "don’t be acting acting fake chat!", "user_color": "#00FF7F" }
+    },
+    {
+      "_id": "e7c09239-5f4d-4e0e-ba3a-f6e6728dd631",
+      "content_offset_seconds": 177,
+      "created_at": "2026-07-13T22:53:07.966Z",
+      "commenter": { "name": "alycia636", "display_name": "alycia636" },
+      "message": { "body": "Www", "user_color": "#FF69B4" }
+    },
+    {
+      "_id": "d0df3013-88ca-48ff-b7b5-23776aa72ca5",
+      "content_offset_seconds": 177,
+      "created_at": "2026-07-13T22:53:08.408Z",
+      "commenter": { "name": "discretionisadvised", "display_name": "discretionisadvised" },
+      "message": { "body": "twitchDino", "user_color": "#8A2BE2" }
+    },
+    {
+      "_id": "cc76bdfc-d77b-4cc1-8aa1-34e73084b9d5",
+      "content_offset_seconds": 177,
+      "created_at": "2026-07-13T22:53:08.432Z",
+      "commenter": { "name": "plotking75", "display_name": "plotking75" },
+      "message": { "body": "DinoDance DinoDance DinoDance DinoDance", "user_color": "#D2691E" }
+    },
+    {
+      "_id": "e4e2e069-5da2-42d0-b3b1-b448596d2c06",
+      "content_offset_seconds": 178,
+      "created_at": "2026-07-13T22:53:09.555Z",
+      "commenter": { "name": "damian_7x", "display_name": "damian_7x" },
+      "message": { "body": "emilyccWstream", "user_color": "#1E90FF" }
+    }
+  ]
+}
