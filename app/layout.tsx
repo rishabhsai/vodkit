@@ -4,9 +4,9 @@ import { GeistMono } from "geist/font/mono";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "VODkit — The open-source post-stream toolkit",
+  title: "VODkit — Twitch chat to YouTube captions",
   description:
-    "Mark moments live, keep chat in sync, and publish better VODs with one open-source workflow.",
+    "Preview, style, sync, and convert a Twitch chat JSON export into a YouTube YTT subtitle file locally in your browser.",
 };
 
 export default function RootLayout({
