@@ -2,6 +2,8 @@
 
 The open-source post-stream toolkit.
 
+**Live site:** [vodkit.vercel.app](https://vodkit.vercel.app)
+
 VODkit is a landing-page prototype for a workflow that turns stream markers into reviewable cuts while keeping the matching Twitch chat synchronized as an optional YouTube caption track.
 
 ## Local development
